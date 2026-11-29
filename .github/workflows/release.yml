@@ -136,13 +136,13 @@ jobs:
             org.opencontainers.image.description=Receives the photos and videos that the Phlix app uploads from an iPhone or iPad and writes them into a folder of a Plex photo library.
             org.opencontainers.image.url=https://phlixapp.com/camera-upload/
             org.opencontainers.image.vendor=Phlix (phlixapp.com)
-            org.opencontainers.image.licenses=LicenseRef-Proprietary
+            org.opencontainers.image.licenses=MIT
           annotations: |
             org.opencontainers.image.title=Phlix Camera Upload
             org.opencontainers.image.description=Receives the photos and videos that the Phlix app uploads from an iPhone or iPad and writes them into a folder of a Plex photo library.
             org.opencontainers.image.url=https://phlixapp.com/camera-upload/
             org.opencontainers.image.vendor=Phlix (phlixapp.com)
-            org.opencontainers.image.licenses=LicenseRef-Proprietary
+            org.opencontainers.image.licenses=MIT
 
       # The Monday run and a run by hand use no saved layers, so that they
       # pick up new packages. A push may reuse layers and is faster.
