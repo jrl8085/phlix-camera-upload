@@ -684,12 +684,12 @@ python3 scripts/check-docs.py --sync
 
 ## 授權
 
-Phlix Camera Upload 可在你擁有或管理的伺服器上，搭配 Phlix App 免費使用。你可以閱讀原始碼，並為自己的用途修改它。未經書面許可，不得販售或散布本程式，無論是否經過修改。完整條款請見 [LICENSE](../../LICENSE)。
+Phlix Camera Upload 是開放原始碼軟體，採用 MIT 授權條款。只要保留著作權聲明與授權條款全文，你就可以使用、複製、修改、散布及販售本程式。完整條款請見 [LICENSE](../../LICENSE)。
 
 - 設定指南：<https://phlixapp.com/camera-upload/>
 - 支援：<https://phlixapp.com/support/>
 
-Copyright (c) 2026 Phlix (phlixapp.com). All rights reserved.
+Copyright (c) 2026 Phlix (phlixapp.com). MIT License.
 
 Phlix is an independent application and is not affiliated with, endorsed, or sponsored by Plex, Inc.
 
