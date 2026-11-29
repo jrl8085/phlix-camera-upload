@@ -684,12 +684,12 @@ Aby spakować umiejętność dla aplikacji Claude, uruchom `sh scripts/build-ski
 
 ## Licencja
 
-Z Phlix Camera Upload można bezpłatnie korzystać razem z aplikacją Phlix na serwerach, które są Twoją własnością lub którymi zarządzasz. Możesz czytać kod źródłowy i zmieniać go na własny użytek. Nie możesz go sprzedawać ani rozpowszechniać, w postaci zmienionej lub nie, bez pisemnej zgody. Pełne warunki (po angielsku) są w pliku [LICENSE](../../LICENSE).
+Phlix Camera Upload to otwarte oprogramowanie na licencji MIT. Możesz go używać, kopiować, zmieniać, rozpowszechniać i sprzedawać, o ile informacja o prawach autorskich i tekst licencji pozostaną dołączone. Pełne warunki (po angielsku) są w pliku [LICENSE](../../LICENSE).
 
 - Instrukcja konfiguracji: https://phlixapp.com/camera-upload/
 - Pomoc techniczna: https://phlixapp.com/support/
 
-Copyright (c) 2026 Phlix (phlixapp.com). Wszelkie prawa zastrzeżone.
+Copyright (c) 2026 Phlix (phlixapp.com). MIT License.
 
 Phlix is an independent application and is not affiliated with, endorsed, or sponsored by Plex, Inc.
 

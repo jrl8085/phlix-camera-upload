@@ -684,12 +684,12 @@ Claudeアプリ用にスキルをパッケージ化するには、`sh scripts/bu
 
 ## ライセンス
 
-Phlix Camera Uploadは、自分が所有または管理するサーバー上で、Phlixアプリと組み合わせて無料で使用できます。ソースコードを読んだり、自分で使うために変更したりすることもできます。書面による許可なく、変更の有無にかかわらず、販売または配布することはできません。条件の全文は[LICENSE](../../LICENSE)にあります。
+Phlix Camera UploadはMITライセンスのオープンソースです。著作権表示とライセンス文を残す限り、使用、複製、変更、配布、販売ができます。条件の全文は[LICENSE](../../LICENSE)にあります。
 
 - セットアップガイド：<https://phlixapp.com/camera-upload/>
 - サポート：<https://phlixapp.com/support/>
 
-Copyright (c) 2026 Phlix (phlixapp.com). All rights reserved.
+Copyright (c) 2026 Phlix (phlixapp.com). MIT License.
 
 Phlix is an independent application and is not affiliated with, endorsed, or sponsored by Plex, Inc.
 

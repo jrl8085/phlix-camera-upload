@@ -406,7 +406,7 @@ def check_dockerfile() -> None:
     for needed in ("PYTHONUNBUFFERED=1", "PYTHONDONTWRITEBYTECODE=1", "PHLIX_CONTAINER=1", f"EXPOSE {DEFAULT_PORT}",
                    'ENTRYPOINT ["python", "-m", "phlix_upload"]', "HEALTHCHECK", "/healthz", "openssl",
                    'org.opencontainers.image.source="https://github.com/jrl8085/phlix-camera-upload"',
-                   'org.opencontainers.image.licenses="LicenseRef-Proprietary"'):
+                   'org.opencontainers.image.licenses="MIT"'):
         if needed not in dockerfile:
             wrong(f"Dockerfile: it lacks {needed}")
     if re.search(r"^\s*(VOLUME|USER)\b", dockerfile, re.M):

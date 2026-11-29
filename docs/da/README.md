@@ -684,12 +684,12 @@ Kør `sh scripts/build-skill-zip.sh` for at pakke skillen til Claude-apperne. De
 
 ## Licens
 
-Phlix Camera Upload er gratis at bruge med Phlix-appen på servere, du ejer eller administrerer. Du må læse kildekoden og ændre den til eget brug. Du må ikke sælge eller distribuere den, hverken ændret eller uændret, uden skriftlig tilladelse. De fulde vilkår står i [LICENSE](../../LICENSE) (på engelsk).
+Phlix Camera Upload er open source under MIT-licensen. Du må bruge, kopiere, ændre, distribuere og sælge den, så længe meddelelsen om ophavsret og licensteksten følger med. De fulde vilkår står i [LICENSE](../../LICENSE) (på engelsk).
 
 - Opsætningsvejledning: https://phlixapp.com/camera-upload/
 - Support: https://phlixapp.com/support/
 
-Copyright (c) 2026 Phlix (phlixapp.com). Alle rettigheder forbeholdes.
+Copyright (c) 2026 Phlix (phlixapp.com). MIT License.
 
 Phlix is an independent application and is not affiliated with, endorsed, or sponsored by Plex, Inc.
 
