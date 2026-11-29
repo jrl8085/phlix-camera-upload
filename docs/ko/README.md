@@ -684,12 +684,12 @@ Claude 앱용으로 스킬을 묶으려면 `sh scripts/build-skill-zip.sh`를 �
 
 ## 라이선스
 
-Phlix Camera Upload는 본인이 소유하거나 관리하는 서버에서 Phlix 앱과 함께 무료로 사용할 수 있습니다. 소스 코드를 읽고 본인의 용도에 맞게 변경할 수 있습니다. 서면 허가 없이는 변경 여부와 관계없이 판매하거나 배포할 수 없습니다. 전체 조건은 [LICENSE](../../LICENSE)에 있습니다.
+Phlix Camera Upload는 MIT 라이선스의 오픈 소스입니다. 저작권 고지와 라이선스 전문을 함께 유지하는 한 사용, 복사, 변경, 배포, 판매할 수 있습니다. 전체 조건은 [LICENSE](../../LICENSE)에 있습니다.
 
 - 설정 가이드: https://phlixapp.com/camera-upload/
 - 지원: https://phlixapp.com/support/
 
-Copyright (c) 2026 Phlix (phlixapp.com). All rights reserved.
+Copyright (c) 2026 Phlix (phlixapp.com). MIT License.
 
 Phlix is an independent application and is not affiliated with, endorsed, or sponsored by Plex, Inc.
 
