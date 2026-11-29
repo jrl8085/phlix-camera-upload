@@ -14,7 +14,7 @@ LABEL org.opencontainers.image.title="Phlix Camera Upload" \
       org.opencontainers.image.url="https://phlixapp.com/camera-upload/" \
       org.opencontainers.image.source="https://github.com/jrl8085/phlix-camera-upload" \
       org.opencontainers.image.vendor="Phlix (phlixapp.com)" \
-      org.opencontainers.image.licenses="LicenseRef-Proprietary"
+      org.opencontainers.image.licenses="MIT"
 
 # First take the fixes that Alpine has published since the base image was
 # made. Then add the one package: the helper runs the openssl command once,
